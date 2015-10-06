@@ -23,6 +23,6 @@
 * Option buckets can be applied and reused freely
 * Ad-hoc command assembly, for example <code>ferad commandA->commandB:options</code>
 * Regular config inheritance
-* Configurators are replaced by configs with predefined chained commands and task options
+* Configurators are replaced by configs with predefined chained tasks and task options
 * Super-tasks or higher-order tasks for discovering?
 * Task imports in configs?
